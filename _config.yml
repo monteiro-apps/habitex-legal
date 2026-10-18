@@ -1,0 +1,7 @@
+title: Habitex
+description: Documentos legais do app Habitex
+lang: pt-BR
+theme: jekyll-theme-minimal
+# Arquivos de apoio que não devem virar páginas públicas
+exclude:
+  - README.md
