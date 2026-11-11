@@ -9,5 +9,7 @@ App de rotina, lembretes, hábitos e notas para iPhone e Android.
 
 - [Política de Privacidade](privacidade/)
 - [Termos de Uso](termos/)
+- [Assinatura e Cancelamento](assinatura/)
+- [Excluir conta](excluir-conta/)
 
 Contato: **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)**
