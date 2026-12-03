@@ -5,7 +5,7 @@ permalink: /assinatura/
 
 # Assinatura Habitex Premium: renovação e cancelamento
 
-**Última atualização:** 10 de novembro de 2026
+**Última atualização:** 2 de dezembro de 2026
 
 A assinatura do Habitex Premium é vendida e cobrada pela loja de onde você baixou o app: **App Store** (iPhone) ou **Google Play** (Android). A desenvolvedora não recebe nem armazena os dados do seu cartão ou de outro meio de pagamento.
 
@@ -13,8 +13,8 @@ A assinatura do Habitex Premium é vendida e cobrada pela loja de onde você bai
 
 | Plano | Preço | Período |
 |---|---|---|
-| Mensal | R$ 9,90 | 1 mês |
-| Anual | R$ 84,90 | 12 meses |
+| Mensal | R$ 4,90 | 1 mês |
+| Anual | R$ 44,90 | 12 meses |
 
 Os preços são exibidos no app, em reais, antes da confirmação da compra. Se houver diferença, vale o preço mostrado na loja no momento da compra.
 
