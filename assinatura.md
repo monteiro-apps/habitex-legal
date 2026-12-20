@@ -5,7 +5,7 @@ permalink: /assinatura/
 
 # Assinatura Habitex Premium: renovação e cancelamento
 
-**Última atualização:** 2 de dezembro de 2026
+**Última atualização:** 20 de dezembro de 2026
 
 A assinatura do Habitex Premium é vendida e cobrada pela loja de onde você baixou o app: **App Store** (iPhone) ou **Google Play** (Android). A desenvolvedora não recebe nem armazena os dados do seu cartão ou de outro meio de pagamento.
 
@@ -13,19 +13,19 @@ A assinatura do Habitex Premium é vendida e cobrada pela loja de onde você bai
 
 | Plano | Preço | Período |
 |---|---|---|
-| Mensal | R$ 4,90 | 1 mês |
-| Anual | R$ 44,90 | 12 meses |
+| Mensal | R$ 9,90 | 1 mês |
+| Anual | R$ 69,90 | 12 meses |
 
 Os preços são exibidos no app, em reais, antes da confirmação da compra. Se houver diferença, vale o preço mostrado na loja no momento da compra.
 
-### Teste grátis de 14 dias
+### Teste grátis de 3 dias
 
-- Novos assinantes têm **14 dias grátis**. O teste vale uma vez por conta da loja (Apple ID ou Conta Google).
+- Novos assinantes têm **3 dias grátis**. O teste vale uma vez por conta da loja (Apple ID ou Conta Google).
 - Durante o teste, nada é cobrado.
-- Se você não cancelar dentro do prazo, a assinatura começa ao fim dos 14 dias e o plano escolhido é cobrado automaticamente:
+- Se você não cancelar dentro do prazo, a assinatura começa ao fim dos 3 dias e o plano escolhido é cobrado automaticamente:
   - **iPhone:** cancele até **24 horas antes** do fim do teste;
   - **Android:** cancele **antes do fim** do teste.
-- Se você cancelar durante o teste, pode continuar usando o Premium até o fim dos 14 dias, conforme as regras de cada loja.
+- Se você cancelar durante o teste, pode continuar usando o Premium até o fim dos 3 dias, conforme as regras de cada loja.
 
 ## 2. Cobrança e renovação automática
 
