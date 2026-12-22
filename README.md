@@ -7,4 +7,4 @@ Documentos legais do app Habitex, publicados pelo GitHub Pages.
 - Assinatura e Cancelamento: https://monteiro-apps.github.io/habitex-legal/assinatura/
 - Excluir conta: https://monteiro-apps.github.io/habitex-legal/excluir-conta/
 
-Contato: monteirooapps@gmail.com
+Contato: suporte@monteiroapps.com.br

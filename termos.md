@@ -101,4 +101,4 @@ Estes Termos seguem as leis do Brasil. Eventuais conflitos podem ser resolvidos 
 
 ## 16. Contato
 
-Jennyffer Monteiro – **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)**
+Jennyffer Monteiro – **[suporte@monteiroapps.com.br](mailto:suporte@monteiroapps.com.br)**

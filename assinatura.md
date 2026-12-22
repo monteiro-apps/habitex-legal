@@ -73,7 +73,7 @@ Os pagamentos são processados pelas lojas, que também decidem sobre reembolsos
 
 ### Direito de arrependimento
 
-Você pode desistir da contratação em até **7 dias**, conforme o art. 49 do Código de Defesa do Consumidor, com devolução do valor pago. Escreva para **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)** ou use os canais acima. No Android, a desenvolvedora pode fazer o reembolso pelo painel do Google Play. No iPhone, o reembolso é feito pela Apple, e a desenvolvedora orienta você no pedido.
+Você pode desistir da contratação em até **7 dias**, conforme o art. 49 do Código de Defesa do Consumidor, com devolução do valor pago. Escreva para **[suporte@monteiroapps.com.br](mailto:suporte@monteiroapps.com.br)** ou use os canais acima. No Android, a desenvolvedora pode fazer o reembolso pelo painel do Google Play. No iPhone, o reembolso é feito pela Apple, e a desenvolvedora orienta você no pedido.
 
 ## 5. Restaurar compras
 
@@ -90,4 +90,4 @@ Quando o Premium terminar, você volta ao plano gratuito. Seus dados não são a
 
 ## 7. Contato
 
-Jennyffer Monteiro – **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)**
+Jennyffer Monteiro – **[suporte@monteiroapps.com.br](mailto:suporte@monteiroapps.com.br)**

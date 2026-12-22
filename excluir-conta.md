@@ -15,7 +15,7 @@ O Habitex é desenvolvido por **Jennyffer Monteiro**. Nesta página você vê co
 
 ## Sem o app
 
-Escreva para **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)** a partir do e-mail da sua conta, com o assunto "Excluir conta". Podemos pedir uma confirmação de que a conta é sua. Respondemos em até 15 dias.
+Escreva para **[suporte@monteiroapps.com.br](mailto:suporte@monteiroapps.com.br)** a partir do e-mail da sua conta, com o assunto "Excluir conta". Podemos pedir uma confirmação de que a conta é sua. Respondemos em até 15 dias.
 
 ## O que é apagado
 

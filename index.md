@@ -12,4 +12,4 @@ App de rotina, lembretes, hábitos e notas para iPhone e Android.
 - [Assinatura e Cancelamento](assinatura/)
 - [Excluir conta](excluir-conta/)
 
-Contato: **[monteirooapps@gmail.com](mailto:monteirooapps@gmail.com)**
+Contato: **[suporte@monteiroapps.com.br](mailto:suporte@monteiroapps.com.br)**
