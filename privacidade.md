@@ -5,7 +5,7 @@ permalink: /privacidade/
 
 # Política de Privacidade do Habitex
 
-**Última atualização:** 22 de dezembro de 2026
+**Última atualização:** 26 de dezembro de 2026
 
 Esta Política explica quais dados o aplicativo Habitex ("app") e o site habitexapp.com.br ("site") usam, onde eles ficam, com quem são compartilhados e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018, LGPD). Ela vale a partir da versão 2.0.0.
 
@@ -37,7 +37,7 @@ Contato para qualquer assunto de privacidade: **[suporte@monteiroapps.com.br](ma
 
 **Dados sensíveis.** O app não pede dados de saúde, religião ou outros dados sensíveis. Hábitos e notas são textos livres: se você escrever algo assim, esse conteúdo recebe a mesma proteção dos demais dados. Evite registrar o que não quiser guardar na sua conta.
 
-**Contagens de uso.** Para entender como o app é usado e melhorá-lo, o Habitex soma algumas ações em totais por dia, por exemplo, quantas vezes a tela do Premium foi aberta ou quantos hábitos foram criados. Cada registro guarda só a data e o total. Ele não guarda quem fez a ação, seu e-mail, seu aparelho nem o conteúdo dos seus hábitos e notas. Ao enviar a contagem, o app usa sua conta conectada só para confirmar que o pedido vem do Habitex, e isso não fica no registro. Os totais ficam no Firestore, no Brasil, e não são usados para publicidade nem para criar perfis. Base legal: legítimo interesse (LGPD, art. 7º, IX), com o mínimo de dados.
+**Contagens de uso.** Para entender como o app é usado e melhorá-lo, o Habitex soma algumas ações em totais por dia, por exemplo, quantas vezes a tela do Premium foi aberta ou quantos hábitos foram criados. Cada registro guarda só a data e o total. Ele não guarda quem fez a ação, seu e-mail, seu aparelho nem o conteúdo dos seus hábitos e notas. O app também pode perguntar por que você não assinou o Premium. Responder é opcional, e guardamos só o total de cada resposta por dia, sem ligar a resposta a você. Ao enviar a contagem, o app usa sua conta conectada só para confirmar que o pedido vem do Habitex, e isso não fica no registro. Os totais ficam no Firestore, no Brasil, e não são usados para publicidade nem para criar perfis. Base legal: legítimo interesse (LGPD, art. 7º, IX), com o mínimo de dados.
 
 Enviamos por e-mail apenas mensagens necessárias para a conta, como a confirmação do cadastro e a redefinição de senha. Não enviamos e-mails de novidades, exceto o aviso de lançamento na App Store, se você se inscrever nele no site.
 
